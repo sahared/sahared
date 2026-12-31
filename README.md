@@ -1,128 +1,141 @@
 # 👋 Hi, I'm Diksha Sahare
 
-Software Development Engineer focused on building **scalable backend platforms, cloud-native systems, and reliable APIs**.
+**Software Engineer | Backend & Distributed Systems | Java, Python, Spring Boot, AWS | AI Engineering**
 
-I bring **3+ years of professional experience at Accenture**, where I worked on enterprise backend platforms including **Identity & Access Management systems, regulated data pipelines, and high-reliability API services**.
+I'm a Software Engineer with **3+ years of professional experience** building backend services, enterprise integrations, data migration systems, and reliable APIs.
 
-Currently pursuing my **MS in Information Systems at Northeastern University (Dec 2026)** and expanding my work into **cloud infrastructure, distributed systems, and AI-enabled backend platforms**.
+At **Accenture**, I worked on Java/Spring Boot microservices, enterprise integrations, identity workflows, and large-scale data migration platforms. More recently, as a Software Engineering Co-op at **Cybersenz**, I built Python-based LLM agents and backend services for insurance benefit verification.
 
----
+I completed my **M.S. in Information Systems at Northeastern University** in December 2026, where I expanded my work across cloud-native architecture, distributed systems, and AI-enabled backend applications.
 
-# 🌟 About Me
+## 🌟 About Me
 
-- 💻 Backend Engineer with **3+ years industry experience**
-- 🎓 MS Information Systems — **Northeastern University**
-- ☁️ **AWS Certified Solutions Architect – Associate**
-- 🔧 Experience building **Java microservices, REST APIs, and enterprise integrations**
-- 🤖 Exploring **LLM-backed systems and intelligent automation**
-- ⚙️ Interested in **platform engineering, distributed systems, and reliability-critical software**
+- 💻 3+ years of professional software engineering experience
+- 🎓 M.S. in Information Systems, Northeastern University
+- ☁️ AWS Certified Solutions Architect – Associate
+- ⚙️ Experienced in Java, Spring Boot, Python, microservices, and REST APIs
+- 🧠 Building LLM-powered applications, agent workflows, and evaluation systems
+- 🚀 Interested in backend engineering, distributed systems, cloud infrastructure, and platform reliability
 
-I enjoy designing systems where **correctness, reliability, and observability matter as much as functionality.**
+I enjoy solving engineering problems involving scalability, performance, reliability, and data consistency.
 
----
+## 🧠 Engineering Focus
 
-# 🧠 Engineering Focus
-
-- Backend Systems & API Design
-- Distributed Systems & System Design
+- Backend Engineering & API Design
+- Microservices & Distributed Systems
+- Data Engineering & Migration
 - Cloud-Native Architecture
 - Infrastructure as Code
 - Performance Optimization
-- Observability & Reliability Engineering
-- AI-Enabled Backend Systems
+- API Security & Enterprise Integrations
+- LLM Agents & AI-Powered Applications
 
----
+## 🚀 Tech Stack
 
-# 🚀 Tech Stack
+### 💻 Languages
 
-## 💻 Languages
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-%2300758F.svg?style=for-the-badge)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-00758F?style=for-the-badge)
 
----
+### ⚙️ Backend & Frameworks
 
-## ⚙️ Backend & Frameworks
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-%23339933.svg?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-%23000000.svg?style=for-the-badge&logo=express&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-%23000000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-%231572B6.svg?style=for-the-badge)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-1572B6?style=for-the-badge)
+![WebSockets](https://img.shields.io/badge/WebSockets-444444?style=for-the-badge)
 
----
+### ☁️ Cloud & DevOps
 
-## ☁️ Cloud & Infrastructure
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-%23623CE4.svg?style=for-the-badge&logo=terraform&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-%232088FF.svg?style=for-the-badge&logo=github-actions&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-623CE4?style=for-the-badge&logo=terraform&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
----
+### 🤖 AI & LLM Engineering
 
-## 🤖 AI & Intelligent Systems
-![OpenAI](https://img.shields.io/badge/OpenAI-LLM_Integration-green?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-Framework-blue?style=for-the-badge)
-![LangGraph](https://img.shields.io/badge/LangGraph-Orchestration-purple?style=for-the-badge)
+![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0078D4?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![LLM Agents](https://img.shields.io/badge/LLM_Agents-6A1B9A?style=for-the-badge)
+![LLM Evaluation](https://img.shields.io/badge/LLM_Evaluation-6A1B9A?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-6A1B9A?style=for-the-badge)
 
----
+### 🗄️ Databases & Data Systems
 
-## 🗄 Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23336791.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-%2300758F.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
 
----
+## 💼 Professional Experience
 
-# 🏆 Certifications
+### 🤖 Software Engineering Co-op, Cybersenz, Inc.
 
-![AWS Certified Solutions Architect](https://img.shields.io/badge/AWS-Solutions_Architect_Associate-%23FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+*February 2026 – May 2026 | Boston, MA*
 
-![Salesforce Platform Developer](https://img.shields.io/badge/Salesforce-Platform_Developer_I-%2300A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
+Built Python-based LLM agent workflows and backend services for insurance benefit verification over live payer conversations.
 
-![Salesforce Administrator](https://img.shields.io/badge/Salesforce-Administrator-%2300A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
+- Developed an LLM orchestration and turn-planning system that selectively invoked model calls, reducing inference costs by **30–50%**.
+- Achieved **94.7% single-turn** and **93.6% multi-turn** extraction accuracy across a 514+ case evaluation suite.
+- Built a FastAPI session service with 9 REST endpoints, HMAC-SHA256-signed webhooks, idempotent request handling, and fail-closed validation.
+- Implemented real-time event ingestion using Playwright, Socket.IO, WebSockets, and HTTP long-polling.
+- Developed schema mapping for 84 extracted fields per session to a downstream PDF service.
+- Built a Node.js portal simulator that reduced integration test runs from approximately 10 minutes to under 1 minute.
 
-![Salesforce Omnistudio Developer](https://img.shields.io/badge/Salesforce-Omnistudio_Developer-%2300A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
+**Technologies:** Python, FastAPI, Azure OpenAI, LLM Agents, Playwright, Socket.IO, WebSockets, Node.js, REST APIs
 
----
+### ⚙️ Accenture
 
-# 💼 Professional Experience
+**Application Development Analyst** | *March 2023 – August 2024*<br>
+**Application Development Associate** | *June 2021 – March 2023*<br>
+*Bengaluru, India*
 
-### Accenture — Application Development Analyst
+Worked on enterprise backend platforms, e-commerce integrations, identity workflows, and data migration systems.
 
-Worked on enterprise-scale backend platforms across **Identity & Access Management and Life Sciences modernization systems.**
+- Developed Java/Spring Boot microservices and REST APIs for e-commerce cart, pricing, and checkout workflows supporting **10,000+ transactions per day**.
+- Integrated Salesforce, SAP, Magento, and Microsoft SQL Server systems, maintaining **99%+ integration uptime**.
+- Optimized a 5-million-record customer synchronization process, reducing execution time from **12 hours to 3–4 hours** through batch processing and multithreading.
+- Built components for a data migration platform supporting Oracle, SQL Server, PostgreSQL, and MySQL.
+- Improved migration performance for 10-million-row workloads from **10 hours to 4 hours** through parallel batch streaming.
+- Increased migration success rates from **70% to 99%** through retry mechanisms, checkpoint recovery, and dead-letter queue handling.
+- Developed SailPoint IdentityIQ rules and workflows for joiner, leaver, and rehire identity lifecycle events.
+- Improved SQL query performance by **25%** and contributed to legacy Java service upgrades.
 
-Key contributions:
+**Technologies:** Java, Spring Boot, REST APIs, Microservices, SQL Server, PostgreSQL, Oracle, MySQL, OAuth 2.0, Salesforce, SAP, Magento, SailPoint IdentityIQ
 
-- Built **Java microservices and REST APIs** for enterprise platforms
-- Automated **IAM lifecycle workflows** improving Day-1 access readiness
-- Designed **cloud-enabled data migration platform** for regulated data pipelines
-- Implemented **validation, retry logic, and failure handling** for large batch workflows
-- Integrated **AWS services for scalable processing and monitoring**
-- Improved **database performance by 25%** and **data transfer efficiency by 30%**
+## 🎓 Education
 
----
+**Northeastern University**<br>
+M.S. in Information Systems | September 2024 – December 2026
 
+**Shri Ramdeobaba College of Engineering and Management**<br>
+B.E. in Electronics Engineering | May 2017 – May 2021
 
-# 📊 GitHub Stats
+## 🏆 Certifications
 
-<p>
-<a href="https://github.com/sahared">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=sahared&theme=radical&layout=compact&exclude_lang=java+r" />
-</a>
+- AWS Certified Solutions Architect – Associate
+- Salesforce Platform Developer I
+- Salesforce Administrator
+- Salesforce OmniStudio Developer
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api?username=sahared&show_icons=true&theme=radical&hide_border=true" alt="GitHub statistics" />
+  <img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=sahared&layout=compact&theme=radical&hide_border=true" alt="Most used programming languages" />
 </p>
 
+## 🌐 Connect With Me
 
----
+- 📫 Email: [sahare.d@northeastern.edu](mailto:sahare.d@northeastern.edu)
+- 💼 LinkedIn: [linkedin.com/in/dikshasahare](https://www.linkedin.com/in/dikshasahare/)
+- 🐙 GitHub: [github.com/sahared](https://github.com/sahared)
 
-# 🌐 Connect With Me
-
-📫 sahare.d@northeastern.edu  
-💼 linkedin.com/in/dikshasahare  
-🐙 github.com/sahared
-
----
-
-⭐ Building backend platforms and cloud systems designed to operate reliably at scale.
-
+⭐ Building reliable backend systems, scalable cloud infrastructure, and intelligent applications.
